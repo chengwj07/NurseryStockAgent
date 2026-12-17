@@ -1,4 +1,4 @@
-# _From UAV Imagery to Asset Value with Vision Foundation Models and an LLM Agent_
+# _From UAV Imagery to Biological Asset Valuation: Integrating Vision Foundation Models and an LLM Agent for Nursery Stock_
 
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24123223.svg)](https://doi.org/10.5281/zenodo.24123223)
