@@ -1,9 +1,7 @@
 # _From UAV Imagery to Biological Asset Valuation: Integrating Vision Foundation Models and an LLM Agent for Nursery Stock_
 
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25475096.svg)](https://doi.org/10.5281/zenodo.25475096)
-  
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25475096.svg)](https://doi.org/10.5281/zenodo.25475096) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 The **Nursery Stock Agent** is a research prototype for extracting, inventorying, and valuing nursery stock from UAV imagery through a natural-language interface. It combines a **Gradio** interface, a **Leaflet** map, a **LangChain-based Planner–Executor agent**, **SAM3**-based crown extraction, and deterministic Python tools for counting, valuation, and report generation.
 
