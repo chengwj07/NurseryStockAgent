@@ -3,6 +3,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25475096.svg)](https://doi.org/10.5281/zenodo.25475096)
   
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 The **Nursery Stock Agent** is a research prototype for extracting, inventorying, and valuing nursery stock from UAV imagery through a natural-language interface. It combines a **Gradio** interface, a **Leaflet** map, a **LangChain-based Planner–Executor agent**, **SAM3**-based crown extraction, and deterministic Python tools for counting, valuation, and report generation.
 
 ## 1. Features
@@ -183,4 +185,8 @@ If this demo supports your research, please cite the associated manuscript:
 
 ## 8. Acknowledgments and third-party software
 
-This application builds on [SAM3](https://github.com/facebookresearch/sam3), [LangChain](https://github.com/langchain-ai/langchain), [Gradio](https://github.com/gradio-app/gradio), [FastAPI](https://github.com/fastapi/fastapi), and [Leaflet](https://leafletjs.com/), among other dependencies. Please consult their respective licenses and model terms. A license for **this repository** should be specified separately before public release.
+This application builds on [SAM3](https://github.com/facebookresearch/sam3), [LangChain](https://github.com/langchain-ai/langchain), [Gradio](https://github.com/gradio-app/gradio), [FastAPI](https://github.com/fastapi/fastapi), and [Leaflet](https://leafletjs.com/), among other dependencies. Please consult their respective licenses and model terms.
+
+## 9. License
+
+The original source code of this repository is licensed under the [MIT License](LICENSE). Third-party software, pretrained models, model checkpoints, and datasets remain subject to their respective licenses and terms.
